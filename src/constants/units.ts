@@ -1,0 +1,198 @@
+// Units - รายการพนักงาน/อุปกรณ์ที่ซื้อได้
+import { Unit } from './types';
+
+export const UNITS: Unit[] = [
+    // Tier 1: Solo Developer
+    {
+        id: 'rubber_duck',
+        name: 'Rubber Duck',
+        emoji: '🦆',
+        description: '"ถามเป็ด แก้บั๊กได้"',
+        basePrice: 15,
+        baseIncome: 0.1,
+        tier: 1,
+    },
+    {
+        id: 'coffee_machine',
+        name: 'Coffee Machine',
+        emoji: '☕',
+        description: '"เชื้อเพลิงของ Developer ทุกคน"',
+        basePrice: 100,
+        baseIncome: 1,
+        tier: 1,
+    },
+    {
+        id: 'mechanical_keyboard',
+        name: 'Mechanical Keyboard',
+        emoji: '⌨️',
+        description: '"คีย์บอร์ดเสียงดัง = โค้ดดี (มั้ง)"',
+        basePrice: 500,
+        baseIncome: 5,
+        tier: 1,
+    },
+
+    // Tier 2: Small Team
+    {
+        id: 'intern',
+        name: 'Intern',
+        emoji: '👶',
+        description: '"ทำกาแฟเก่ง โค้ดก็พอได้"',
+        basePrice: 2000,
+        baseIncome: 20,
+        tier: 2,
+    },
+    {
+        id: 'junior_dev',
+        name: 'Junior Dev',
+        emoji: '👨‍💻',
+        description: '"ใช้ Stack Overflow เป็น"',
+        basePrice: 10000,
+        baseIncome: 100,
+        tier: 2,
+    },
+    {
+        id: 'senior_dev',
+        name: 'Senior Dev',
+        emoji: '🧙‍♂️',
+        description: '"แก้บั๊กด้วยสายตา"',
+        basePrice: 50000,
+        baseIncome: 500,
+        tier: 2,
+    },
+
+    // Tier 3: Startup
+    {
+        id: 'product_manager',
+        name: 'Product Manager',
+        emoji: '📋',
+        description: '"เพิ่ม Feature ทุกวัน"',
+        basePrice: 200000,
+        baseIncome: 2000,
+        tier: 3,
+    },
+    {
+        id: 'devops_engineer',
+        name: 'DevOps Engineer',
+        emoji: '🔧',
+        description: '"ถ้ามันรันบนเครื่องเขา = ใช้ได้"',
+        basePrice: 500000,
+        baseIncome: 5000,
+        tier: 3,
+    },
+    {
+        id: 'ui_ux_designer',
+        name: 'UI/UX Designer',
+        emoji: '🎨',
+        description: '"ขยับปุ่ม 1px อยู่ 3 วัน"',
+        basePrice: 1000000,
+        baseIncome: 10000,
+        tier: 3,
+    },
+
+    // Tier 4: Software House
+    {
+        id: 'scrum_master',
+        name: 'Scrum Master',
+        emoji: '🏃',
+        description: '"จัด Daily Standup 24/7"',
+        basePrice: 5000000,
+        baseIncome: 50000,
+        tier: 4,
+    },
+    {
+        id: 'tech_lead',
+        name: 'Tech Lead',
+        emoji: '👑',
+        description: '"Reject ทุก PR"',
+        basePrice: 20000000,
+        baseIncome: 200000,
+        tier: 4,
+    },
+    {
+        id: 'qa_team',
+        name: 'QA Team',
+        emoji: '🔍',
+        description: '"หาบั๊กได้ทุกที่ยกเว้น Production"',
+        basePrice: 50000000,
+        baseIncome: 500000,
+        tier: 4,
+    },
+
+    // Tier 5: Tech Company
+    {
+        id: 'ai_department',
+        name: 'AI Department',
+        emoji: '🤖',
+        description: '"ใส่ AI ลงไปในทุกอย่าง"',
+        basePrice: 200000000,
+        baseIncome: 2000000,
+        tier: 5,
+    },
+    {
+        id: 'cloud_infrastructure',
+        name: 'Cloud Infrastructure',
+        emoji: '☁️',
+        description: '"ค่า AWS แพงกว่าเงินเดือน"',
+        basePrice: 1000000000,
+        baseIncome: 10000000,
+        tier: 5,
+    },
+    {
+        id: 'data_center',
+        name: 'Data Center',
+        emoji: '🏢',
+        description: '"เครื่องร้อน = เงินเข้า"',
+        basePrice: 5000000000,
+        baseIncome: 50000000,
+        tier: 5,
+    },
+
+    // Tier 6: Tech Giant
+    {
+        id: 'satellite_network',
+        name: 'Satellite Network',
+        emoji: '🛰️',
+        description: '"อินเตอร์เน็ตทั่วโลก"',
+        basePrice: 50000000000,
+        baseIncome: 500000000,
+        tier: 6,
+    },
+    {
+        id: 'quantum_computer',
+        name: 'Quantum Computer',
+        emoji: '⚛️',
+        description: '"แก้ปัญหาที่ยังไม่มีใครถาม"',
+        basePrice: 500000000000,
+        baseIncome: 5000000000,
+        tier: 6,
+    },
+    {
+        id: 'mars_colony',
+        name: 'Mars Colony',
+        emoji: '🚀',
+        description: '"Offshore Development ระดับดาวอังคาร"',
+        basePrice: 5000000000000,
+        baseIncome: 50000000000,
+        tier: 6,
+    },
+
+    // Tier 7: World Domination
+    {
+        id: 'mind_control_chip',
+        name: 'Mind Control Chip',
+        emoji: '🧠',
+        description: '"ทุกคนใช้แอพเรา (บังคับ)"',
+        basePrice: 100000000000000,
+        baseIncome: 1000000000000,
+        tier: 7,
+    },
+    {
+        id: 'time_machine',
+        name: 'Time Machine',
+        emoji: '⏰',
+        description: '"กลับไปซื้อ Bitcoin ปี 2010"',
+        basePrice: 1000000000000000,
+        baseIncome: 10000000000000,
+        tier: 7,
+    },
+];
